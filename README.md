@@ -4,6 +4,8 @@ Sanitized, portable skills for working on Wingman Be Free.
 
 ## Skills
 
+- `building-on-ambulando`: project architecture, local-first responsiveness and cross-client change/delivery guidance
+
 - `wingman-be-free-platform`: compact architecture and routing entrypoint
 - `forgejo-tower`: Tower-backed Forgejo setup, organizations, repositories, users, sharing, issues, Actions, and CI
 - `flight-deck-workflow`: Flight Deck and supervised work
