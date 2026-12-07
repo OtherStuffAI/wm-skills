@@ -18,6 +18,7 @@ Sanitized, portable skills for working on Wingman Be Free.
 - `artifacts`: Artifact WApp and visual review surfaces
 - `ambulando-canvas`: Tower-backed canvas reading, real task creation, source records, private HTML and Excalidraw publishing
 - `ambulando-artefacts`: channel-owned Docs, editable whiteboards, private HTML and typed System Flows without requiring a canvas
+- `processing-inbox`: Chief of Staff Personal Inbox structured proposal preparation without speculative execution
 - `wingman-first-setup`: first Tower workspace, Autopilot, sovereign bot, transport, and Flight Deck connection
 
 The platform skill is intentionally short. Conditional operating detail belongs in its references or the specialist skill that owns the workflow.
